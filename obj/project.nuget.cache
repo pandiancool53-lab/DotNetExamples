@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qVKx3qFlffA=",
+  "success": true,
+  "projectFilePath": "C:\\Pandian\\GitHubCopilotTraining\\Sample .NetApp\\SampleWebApp\\SampleWebApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pannpn\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\pannpn\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
